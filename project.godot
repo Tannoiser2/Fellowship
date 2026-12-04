@@ -39,3 +39,7 @@ texture={
 "compress/lossy_quality": 0.92,
 "mipmaps/generate": true
 }
+
+[autoload]
+
+ToccoTesto="*res://scripts/tocco_testo.gd"
